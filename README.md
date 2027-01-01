@@ -44,7 +44,7 @@ The default API base is `https://api.supertoken.id/v1` (note the `/v1`).
 Model ids come from the SUPERTOKEN catalog; pass the exact id shown there:
 
 ```ruby
-chat = RubyLLM.chat(model: "st/GLM-5.3-Flash", provider: :supertoken)
+chat = RubyLLM.chat(model: "supertoken/glm-5.3-flash", provider: :supertoken)
 response = chat.ask "Write a haiku about prepaid API credits."
 puts response.content
 ```

@@ -13,7 +13,7 @@ module RubyLLM
     # The provider reuses RubyLLM's built-in Chat Completions protocol;
     # only the host, auth header and configuration are SUPERTOKEN's.
     # Model ids come from the SUPERTOKEN catalog (for example
-    # "st/GLM-5.3-Flash") and are not bundled in a registry file, so
+    # "supertoken/glm-5.3-flash") and are not bundled in a registry file, so
     # the provider assumes model ids exist instead of validating them
     # against a catalog this gem cannot keep current. That assumption
     # says nothing about a model's capabilities: only use features
